@@ -1,0 +1,16 @@
+!<thin>
+//                                              104       `
+rknpu_drv.o/
+rknpu_reset.o/
+rknpu_job.o/
+rknpu_debugger.o/
+rknpu_iommu.o/
+rknpu_devfreq.o/
+rknpu_gem.o/
+/0              0           0     0     644     407736    `
+/13             0           0     0     644     248976    `
+/28             0           0     0     644     383392    `
+/41             0           0     0     644     328288    `
+/59             0           0     0     644     286640    `
+/74             0           0     0     644     300352    `
+/91             0           0     0     644     363728    `
